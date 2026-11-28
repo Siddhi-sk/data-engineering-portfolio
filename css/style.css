@@ -1,7 +1,25 @@
 /* Base */
 html { scroll-behavior: smooth; }
 body { overflow-x: hidden; }
-section[id] { scroll-margin-top: 4rem; }
+section[id] { scroll-margin-top: 1rem; }
+
+/* ===== Navbar: only at the top of the page, scrolls away with the content ===== */
+#navbar {
+  position: absolute;   /* not fixed, so it does not follow you while scrolling */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  background: transparent;
+  border-bottom: 1px solid transparent;
+}
+/* Mobile menu: solid so the links are easy to read */
+#navbar #mobile-menu {
+  background: #111B2E;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  border: 1px solid rgba(34, 211, 238, 0.2);
+}
 
 /* Skip link (keyboard accessibility) */
 .skip-link {
