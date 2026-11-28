@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siddhi Kshirsagar | Data Engineer</title>
+  <meta name="description" content="Siddhi Kshirsagar is a Data Engineer skilled in PySpark, Spark SQL, SQL, Databricks, Delta Lake, AWS and Azure. See her RetailPulse pipeline project, skills and experience." />
+  <meta name="author" content="Siddhi Kshirsagar" />
+  <meta name="theme-color" content="#0B1220" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B1220'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='30' fill='%2322D3EE'%3ESK%3C/text%3E%3C/svg%3E" />
+
+  <!-- Social share preview (update the URL in Step 8 after deploying) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Siddhi Kshirsagar | Data Engineer" />
+  <meta property="og:description" content="Data Engineer skilled in PySpark, Spark SQL, Databricks, Delta Lake, AWS and Azure." />
+  <meta property="og:url" content="https://portfolio-ql91zv4sj-siddhi-kshirsagars-projects.vercel.app/" />
+  <meta property="og:image" content="https://portfolio-ql91zv4sj-siddhi-kshirsagars-projects.vercel.app/images/siddhi.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Siddhi Kshirsagar | Data Engineer" />
+  <meta name="twitter:description" content="Data Engineer skilled in PySpark, Spark SQL, Databricks, Delta Lake, AWS and Azure." />
+
+  <!-- Structured data for search engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Siddhi Kshirsagar",
+    "jobTitle": "Data Engineer",
+    "email": "mailto:siddhi.kshirsagar2303@gmail.com",
+    "sameAs": [
+      "https://github.com/Siddhi-sk",
+      "https://linkedin.com/in/siddhi-kshirsagar-3b2588269"
+    ],
+    "knowsAbout": ["PySpark", "Spark SQL", "SQL", "Databricks", "Delta Lake", "AWS", "Azure", "Apache Airflow", "Snowflake"]
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy:   { 950: '#070B14', 900: '#0B1220', 800: '#111B2E', 700: '#1A2740' },
+            accent: { DEFAULT: '#22D3EE', soft: '#67E8F9', deep: '#0891B2' },
+            violet: { glow: '#8B5CF6' }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif']
+          },
+          keyframes: {
+            float:  { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-12px)' } },
+            fadeUp: { '0%': { opacity: 0, transform: 'translateY(24px)' }, '100%': { opacity: 1, transform: 'translateY(0)' } }
+          },
+          animation: {
+            float:  'float 5s ease-in-out infinite',
+            fadeUp: 'fadeUp 0.8s ease-out forwards'
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="bg-navy-900 text-slate-300 font-sans antialiased">
+
+  <!-- Skip link (for keyboard users) -->
+  <a href="#about" class="skip-link">Skip to content</a>
+
+  <!-- Scroll progress bar -->
+  <div id="progress" class="progress-bar" aria-hidden="true"></div>
+
+  <!-- Cursor glow (desktop only) -->
+  <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between" aria-label="Main navigation">
+      <a href="#home" class="font-display text-2xl font-bold text-white">
+        SK<span class="text-accent">.</span>
+      </a>
+
+      <ul class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <li><a href="#home" class="nav-link hover:text-accent transition">Home</a></li>
+        <li><a href="#about" class="nav-link hover:text-accent transition">About</a></li>
+        <li><a href="#skills" class="nav-link hover:text-accent transition">Skills</a></li>
+        <li><a href="#experience" class="nav-link hover:text-accent transition">Experience</a></li>
+        <li><a href="#projects" class="nav-link hover:text-accent transition">Projects</a></li>
+        <li><a href="#contact" class="px-4 py-2 rounded-full border border-accent text-accent hover:bg-accent hover:text-navy-900 transition">Contact</a></li>
+      </ul>
+
+      <!-- Mobile menu button -->
+      <button id="menu-btn" class="md:hidden text-white text-3xl leading-none" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">&#9776;</button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden glass mx-4 rounded-2xl p-5">
+      <ul class="flex flex-col gap-4 text-sm font-medium">
+        <li><a href="#home" class="block hover:text-accent">Home</a></li>
+        <li><a href="#about" class="block hover:text-accent">About</a></li>
+        <li><a href="#skills" class="block hover:text-accent">Skills</a></li>
+        <li><a href="#experience" class="block hover:text-accent">Experience</a></li>
+        <li><a href="#projects" class="block hover:text-accent">Projects</a></li>
+        <li><a href="#contact" class="block text-accent">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+  <!-- ================= HERO ================= -->
+  <section id="home" class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden">
+
+    <!-- Background glow + grid -->
+    <div class="absolute -top-32 -left-32 w-96 h-96 bg-accent/20 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-0 -right-32 w-96 h-96 bg-violet-glow/20 rounded-full blur-3xl"></div>
+    <div class="absolute inset-0 opacity-[0.05]"
+         style="background-image: linear-gradient(#22D3EE 1px, transparent 1px), linear-gradient(90deg, #22D3EE 1px, transparent 1px); background-size: 48px 48px;"></div>
+
+    <div class="relative max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-14 items-center">
+
+      <!-- Left: text -->
+      <div class="animate-fadeUp">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass text-xs text-accent-soft">
+          <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+          Open to Data Engineer opportunities
+        </span>
+
+        <h1 class="mt-6 font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight">
+          Hi, I'm <span class="gradient-text">Siddhi Kshirsagar</span>
+        </h1>
+
+        <h2 class="mt-4 text-xl sm:text-2xl font-display text-slate-200 h-8">
+          <span id="typing"></span><span class="cursor text-accent">|</span>
+        </h2>
+
+        <p class="mt-6 text-slate-400 leading-relaxed max-w-lg">
+          MCA graduate and Data Engineer Intern. I build reliable ETL pipelines with
+          PySpark, Spark SQL and Databricks, and I have worked with AWS and Azure data
+          tools. I turn raw data into clean, analysis-ready tables using the
+          Bronze, Silver and Gold layers.
+        </p>
+
+        <!-- Buttons -->
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#projects"
+             class="px-6 py-3 rounded-full bg-accent text-navy-900 font-semibold hover:bg-accent-soft hover:-translate-y-1 transition shadow-lg shadow-accent/30">
+            View Projects
+          </a>
+          <a href="assets/Siddhi_Kshirsagar_Data_Engineer_Resume_AWS_and_Azure.pdf" download
+             class="px-6 py-3 rounded-full border border-slate-600 text-white hover:border-accent hover:text-accent hover:-translate-y-1 transition">
+            Download Resume
+          </a>
+        </div>
+
+        <!-- Social links -->
+        <div class="mt-8 flex flex-wrap gap-3 text-sm">
+          <a href="https://github.com/Siddhi-sk" target="_blank" rel="noopener"
+             class="px-4 py-2 rounded-full glass hover:text-accent transition">GitHub</a>
+          <a href="https://linkedin.com/in/siddhi-kshirsagar-3b2588269" target="_blank" rel="noopener"
+             class="px-4 py-2 rounded-full glass hover:text-accent transition">LinkedIn</a>
+          <a href="mailto:siddhi.kshirsagar2303@gmail.com"
+             class="px-4 py-2 rounded-full glass hover:text-accent transition">Email</a>
+        </div>
+      </div>
+
+      <!-- Right: photo -->
+      <div class="relative flex justify-center animate-fadeUp" style="animation-delay: .2s; opacity: 0;">
+        <!-- Glow behind photo -->
+        <div class="absolute w-72 h-80 sm:w-80 sm:h-96 rounded-3xl bg-gradient-to-tr from-accent to-violet-glow blur-2xl opacity-40"></div>
+
+        <div class="relative p-1 rounded-3xl bg-gradient-to-tr from-accent to-violet-glow animate-float">
+          <img src="images/siddhi.png" alt="Portrait of Siddhi Kshirsagar" fetchpriority="high"
+               class="w-72 h-80 sm:w-80 sm:h-96 object-cover object-top rounded-[1.35rem]" />
+        </div>
+
+        <!-- Floating tech chips -->
+        <span class="absolute top-6 -left-2 sm:-left-6 px-3 py-1 rounded-full glass text-xs text-accent-soft animate-float">PySpark</span>
+        <span class="absolute top-1/2 -right-2 sm:-right-6 px-3 py-1 rounded-full glass text-xs text-accent-soft animate-float" style="animation-delay:1s">Databricks</span>
+        <span class="absolute bottom-8 -left-2 sm:-left-4 px-3 py-1 rounded-full glass text-xs text-accent-soft animate-float" style="animation-delay:2s">AWS</span>
+        <span class="absolute bottom-24 -right-2 sm:-right-4 px-3 py-1 rounded-full glass text-xs text-accent-soft animate-float" style="animation-delay:3s">Azure</span>
+      </div>
+    </div>
+
+    <!-- Quick stats -->
+    <div class="absolute bottom-6 inset-x-0 hidden lg:block">
+      <div class="max-w-6xl mx-auto px-6 flex gap-10 text-sm text-slate-400">
+        <div><span class="text-white font-display text-xl font-bold">8.99</span> MCA CGPA</div>
+        <div><span class="text-white font-display text-xl font-bold">1st</span> Rank in MCA</div>
+        <div><span class="text-white font-display text-xl font-bold">22</span> Tables in RetailPulse</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="relative py-24">
+    <div class="max-w-6xl mx-auto px-6">
+
+      <div class="reveal">
+        <p class="text-accent text-sm font-medium tracking-widest uppercase">01 / About</p>
+        <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-white">
+          Turning raw data into <span class="gradient-text">reliable pipelines</span>
+        </h2>
+      </div>
+
+      <div class="mt-12 grid lg:grid-cols-2 gap-12 items-start">
+
+        <!-- Left: text -->
+        <div class="reveal space-y-5 text-slate-400 leading-relaxed">
+          <p>
+            I'm an <span class="text-white font-medium">MCA graduate and Data Engineer Intern</span>.
+            I work with PySpark, Spark SQL, SQL and Databricks, and I have basic knowledge of Python.
+          </p>
+          <p>
+            I have also learned Delta Lake, <span class="text-white font-medium">AWS</span> (EMR, S3, EC2)
+            and the <span class="text-white font-medium">Azure</span> data tools (Azure Databricks,
+            Azure Data Factory, ADLS Gen2, Synapse Analytics).
+          </p>
+          <p>
+            I built an ETL pipeline that takes raw retail sales data and turns it into clean data ready
+            for analysis, using Bronze, Silver and Gold layers. I learn fast, like solving problems,
+            and want to build reliable data pipelines.
+          </p>
+
+          <!-- What I do -->
+          <div class="pt-4 grid sm:grid-cols-3 gap-4">
+            <div class="glass rounded-xl p-4 transition">
+              <p class="text-accent font-display font-semibold">Build</p>
+              <p class="mt-1 text-sm">ETL pipelines in PySpark on Databricks</p>
+            </div>
+            <div class="glass rounded-xl p-4 transition">
+              <p class="text-accent font-display font-semibold">Query</p>
+              <p class="mt-1 text-sm">SQL and Spark SQL on large tables</p>
+            </div>
+            <div class="glass rounded-xl p-4 transition">
+              <p class="text-accent font-display font-semibold">Validate</p>
+              <p class="mt-1 text-sm">Errors, duplicates and missing values</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: highlight cards -->
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div class="reveal" style="transition-delay:.05s">
+            <div class="glass rounded-2xl p-6 h-full card-hover">
+              <p class="text-xs uppercase tracking-widest text-slate-500">Current Role</p>
+              <p class="mt-2 font-display text-xl font-semibold text-white">Data Engineer Intern</p>
+              <p class="mt-1 text-sm text-accent-soft">Integrationasp</p>
+              <p class="text-sm text-slate-500">Jun 2026 – Present</p>
+            </div>
+          </div>
+
+          <div class="reveal" style="transition-delay:.15s">
+            <div class="glass rounded-2xl p-6 h-full card-hover">
+              <p class="text-xs uppercase tracking-widest text-slate-500">Education</p>
+              <p class="mt-2 font-display text-xl font-semibold text-white">MCA &middot; 8.99 CGPA</p>
+              <p class="mt-1 text-sm text-accent-soft">Savitribai Phule Pune University</p>
+              <p class="text-sm text-slate-500">2024 – 2026</p>
+            </div>
+          </div>
+
+          <div class="reveal" style="transition-delay:.25s">
+            <div class="glass rounded-2xl p-6 h-full card-hover">
+              <p class="text-xs uppercase tracking-widest text-slate-500">Achievement</p>
+              <p class="mt-2 font-display text-xl font-semibold text-white">1st Rank in MCA</p>
+              <p class="mt-1 text-sm text-slate-400">Academic excellence</p>
+            </div>
+          </div>
+
+          <div class="reveal" style="transition-delay:.35s">
+            <div class="glass rounded-2xl p-6 h-full card-hover">
+              <p class="text-xs uppercase tracking-widest text-slate-500">Flagship Project</p>
+              <p class="mt-2 font-display text-xl font-semibold text-white">RetailPulse</p>
+              <p class="mt-1 text-sm text-slate-400">22 Unity Catalog tables, Bronze &rarr; Silver &rarr; Gold</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" class="relative py-24 bg-navy-800/40">
+    <div class="max-w-6xl mx-auto px-6">
+
+      <div class="reveal">
+        <p class="text-accent text-sm font-medium tracking-widest uppercase">02 / Skills</p>
+        <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-white">
+          Technical <span class="gradient-text">toolkit</span>
+        </h2>
+        <p class="mt-3 text-slate-400 max-w-2xl">
+          The languages, platforms and practices I use to build data pipelines.
+        </p>
+      </div>
+
+      <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- 1. Programming -->
+        <div class="reveal">
+          <div class="glass rounded-2xl p-6 h-full card-hover">
+            <div class="flex items-center gap-3">
+              <span class="icon-box">&lt;/&gt;</span>
+              <h3 class="font-display text-lg font-semibold text-white">Programming &amp; Query</h3>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="chip">SQL</span>
+              <span class="chip">Joins</span>
+              <span class="chip">Subqueries</span>
+              <span class="chip">CTEs</span>
+              <span class="chip">Window Functions</span>
+              <span class="chip">Aggregations</span>
+              <span class="chip">Python (Basics)</span>
+              <span class="chip">Shell (Basics)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Big Data -->
+        <div class="reveal" style="transition-delay:.1s">
+          <div class="glass rounded-2xl p-6 h-full card-hover">
+            <div class="flex items-center gap-3">
+              <span class="icon-box">&#9889;</span>
+              <h3 class="font-display text-lg font-semibold text-white">Big Data &amp; Spark</h3>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="chip">Apache Spark</span>
+              <span class="chip">PySpark</span>
+              <span class="chip">Spark SQL</span>
+              <span class="chip">RDDs</span>
+              <span class="chip">DataFrames</span>
+              <span class="chip">Datasets</span>
+              <span class="chip">Hive (Basics)</span>
+              <span class="chip">Partitioning</span>
+              <span class="chip">Caching</span>
+              <span class="chip">Broadcast Joins</span>
+              <span class="chip">Shuffle Optimization</span>
+              <span class="chip">Data Skew Handling</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Databricks -->
+        <div class="reveal" style="transition-delay:.2s">
+          <div class="glass rounded-2xl p-6 h-full card-hover">
+            <div class="flex items-center gap-3">
+              <span class="icon-box">&#9670;</span>
+              <h3 class="font-display text-lg font-semibold text-white">Databricks &amp; Lakehouse</h3>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="chip">Workspace</span>
+              <span class="chip">Notebooks</span>
+              <span class="chip">Clusters</span>
+              <span class="chip">Spark Jobs</span>
+              <span class="chip">Delta Lake</span>
+              <span class="chip">ACID</span>
+              <span class="chip">MERGE / Upsert</span>
+              <span class="chip">Time Travel</span>
+              <span class="chip">Medallion Architecture</span>
+              <span class="chip">Unity Catalog</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. AWS -->
+        <div class="reveal">
+          <div class="glass rounded-2xl p-6 h-full card-hover">
+            <div class="flex items-center gap-3">
+              <span class="icon-box">&#9729;</span>
+              <h3 class="font-display text-lg font-semibold text-white">AWS Cloud</h3>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="chip">Amazon EMR</span>
+              <span class="chip">S3</span>
+              <span class="chip">EC2</span>
+              <span class="chip">IAM (Basics)</span>
+              <span class="chip">AWS Glue (Basics)</span>
+              <span class="chip">Athena (Basics)</span>
+              <span class="chip">Partitioned Data Lake Layouts</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Azure -->
+        <div class="reveal" style="transition-delay:.1s">
+          <div class="glass rounded-2xl p-6 h-full card-hover">
+            <div class="flex items-center gap-3">
+              <span class="icon-box">&#9729;</span>
+              <h3 class="font-display text-lg font-semibold text-white">Azure Data Platform</h3>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="chip">Azure Databricks</span>
+              <span class="chip">Azure Data Factory</span>
+              <span class="chip">ADLS Gen2</span>
+              <span class="chip">Blob Storage</span>
+              <span class="chip">Azure SQL Database</span>
+              <span class="chip">Synapse Analytics</span>
+              <span class="chip">Key Vault</span>
+              <span class="chip">Azure AD / RBAC (Basics)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Orchestration & Streaming -->
+        <div class="reveal" style="transition-delay:.2s">
+          <div class="glass rounded-2xl p-6 h-full card-hover">
+            <div class="flex items-center gap-3">
+              <span class="icon-box">&#8635;</span>
+              <h3 class="font-display text-lg font-semibold text-white">Orchestration &amp; Streaming</h3>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="chip">Apache Airflow</span>
+              <span class="chip">DAG Design</span>
+              <span class="chip">Scheduling</span>
+              <span class="chip">Retries &amp; Monitoring</span>
+              <span class="chip">ADF Pipelines &amp; Triggers</span>
+              <span class="chip">Kafka (Concepts)</span>
+              <span class="chip">Event Hubs</span>
+              <span class="chip">Structured Streaming (Basics)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Data Modeling -->
+        <div class="reveal">
+          <div class="glass rounded-2xl p-6 h-full card-hover">
+            <div class="flex items-center gap-3">
+              <span class="icon-box">&#9638;</span>
+              <h3 class="font-display text-lg font-semibold text-white">Modeling &amp; Warehousing</h3>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="chip">Star Schema</span>
+              <span class="chip">Snowflake Schema</span>
+              <span class="chip">Fact &amp; Dimension Tables</span>
+              <span class="chip">SCD</span>
+              <span class="chip">Normalization</span>
+              <span class="chip">ETL vs ELT</span>
+              <span class="chip">Lake vs Warehouse vs Lakehouse</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Data Quality -->
+        <div class="reveal" style="transition-delay:.1s">
+          <div class="glass rounded-2xl p-6 h-full card-hover">
+            <div class="flex items-center gap-3">
+              <span class="icon-box">&#10003;</span>
+              <h3 class="font-display text-lg font-semibold text-white">Data Quality &amp; Reliability</h3>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="chip">Data Cleaning</span>
+              <span class="chip">Validation Checks</span>
+              <span class="chip">Schema Handling</span>
+              <span class="chip">Deduplication</span>
+              <span class="chip">Error Handling &amp; Logging</span>
+              <span class="chip">Incremental Loads</span>
+              <span class="chip">Full Loads</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Databases, Formats, Tools -->
+        <div class="reveal" style="transition-delay:.2s">
+          <div class="glass rounded-2xl p-6 h-full card-hover">
+            <div class="flex items-center gap-3">
+              <span class="icon-box">&#9881;</span>
+              <h3 class="font-display text-lg font-semibold text-white">Databases, Formats &amp; Tools</h3>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="chip">MySQL</span>
+              <span class="chip">Snowflake</span>
+              <span class="chip">Query Optimization</span>
+              <span class="chip">Parquet</span>
+              <span class="chip">ORC</span>
+              <span class="chip">Avro</span>
+              <span class="chip">JSON</span>
+              <span class="chip">CSV</span>
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">VS Code</span>
+              <span class="chip">IntelliJ IDEA</span>
+              <span class="chip">Google Colab</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE & EDUCATION ================= -->
+  <section id="experience" class="relative py-24">
+    <div class="max-w-6xl mx-auto px-6">
+
+      <div class="reveal">
+        <p class="text-accent text-sm font-medium tracking-widest uppercase">03 / Journey</p>
+        <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-white">
+          Experience &amp; <span class="gradient-text">Education</span>
+        </h2>
+      </div>
+
+      <div class="mt-14 grid lg:grid-cols-2 gap-14">
+
+        <!-- ===== Experience column ===== -->
+        <div>
+          <h3 class="reveal font-display text-xl font-semibold text-white flex items-center gap-3">
+            <span class="icon-box">&#128188;</span> Work Experience
+          </h3>
+
+          <div class="timeline mt-8">
+            <div class="timeline-item reveal">
+              <span class="timeline-dot current"></span>
+              <div class="glass rounded-2xl p-6 card-hover">
+                <div class="flex flex-wrap items-start justify-between gap-2">
+                  <div>
+                    <h4 class="font-display text-lg font-semibold text-white">Data Engineer Intern</h4>
+                    <p class="text-accent-soft text-sm">Integrationasp</p>
+                  </div>
+                  <span class="text-xs px-3 py-1 rounded-full bg-accent/10 border border-accent/30 text-accent">
+                    Jun 2026 – Present
+                  </span>
+                </div>
+
+                <ul class="mt-5 space-y-3 text-sm text-slate-400">
+                  <li class="flex gap-3"><span class="text-accent">&#10148;</span>
+                    Build ETL pipelines using PySpark on Databricks to bring in, clean and load data.</li>
+                  <li class="flex gap-3"><span class="text-accent">&#10148;</span>
+                    Write SQL and Spark SQL queries for joins and totals on large tables.</li>
+                  <li class="flex gap-3"><span class="text-accent">&#10148;</span>
+                    Check the data for errors, duplicates and missing values so the final output is correct.</li>
+                </ul>
+
+                <div class="mt-5 flex flex-wrap gap-2">
+                  <span class="chip">PySpark</span>
+                  <span class="chip">Databricks</span>
+                  <span class="chip">SQL</span>
+                  <span class="chip">Spark SQL</span>
+                  <span class="chip">Data Quality</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== Education column ===== -->
+        <div>
+          <h3 class="reveal font-display text-xl font-semibold text-white flex items-center gap-3">
+            <span class="icon-box">&#127891;</span> Education
+          </h3>
+
+          <div class="timeline mt-8 space-y-8">
+
+            <!-- MCA -->
+            <div class="timeline-item reveal">
+              <span class="timeline-dot"></span>
+              <div class="glass rounded-2xl p-6 card-hover">
+                <div class="flex flex-wrap items-start justify-between gap-2">
+                  <div>
+                    <h4 class="font-display text-lg font-semibold text-white">Master of Computer Applications (MCA)</h4>
+                    <p class="text-accent-soft text-sm">Savitribai Phule Pune University</p>
+                  </div>
+                  <span class="text-xs px-3 py-1 rounded-full bg-accent/10 border border-accent/30 text-accent">
+                    2024 – 2026
+                  </span>
+                </div>
+                <p class="mt-4 text-sm text-slate-400">
+                  CGPA: <span class="text-white font-semibold">8.99</span> &middot; 1st Rank in MCA
+                </p>
+              </div>
+            </div>
+
+            <!-- BCA -->
+            <div class="timeline-item reveal" style="transition-delay:.1s">
+              <span class="timeline-dot"></span>
+              <div class="glass rounded-2xl p-6 card-hover">
+                <div class="flex flex-wrap items-start justify-between gap-2">
+                  <div>
+                    <h4 class="font-display text-lg font-semibold text-white">Bachelor of Computer Applications (BCA)</h4>
+                    <p class="text-accent-soft text-sm">Savitribai Phule Pune University</p>
+                  </div>
+                  <span class="text-xs px-3 py-1 rounded-full bg-accent/10 border border-accent/30 text-accent">
+                    2021 – 2024
+                  </span>
+                </div>
+                <p class="mt-4 text-sm text-slate-400">
+                  CGPA: <span class="text-white font-semibold">8.25</span>
+                </p>
+              </div>
+            </div>
+
+            <!-- Certification -->
+            <div class="timeline-item reveal" style="transition-delay:.2s">
+              <span class="timeline-dot"></span>
+              <div class="glass rounded-2xl p-6 card-hover">
+                <p class="text-xs uppercase tracking-widest text-slate-500">Certification</p>
+                <h4 class="mt-2 font-display text-lg font-semibold text-white">Data Engineering Course</h4>
+                <p class="text-accent-soft text-sm">Zeyobron Analytics</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="relative py-24 bg-navy-800/40 overflow-hidden">
+    <div class="absolute -top-24 right-0 w-96 h-96 bg-violet-glow/10 rounded-full blur-3xl"></div>
+
+    <div class="relative max-w-6xl mx-auto px-6">
+
+      <div class="reveal">
+        <p class="text-accent text-sm font-medium tracking-widest uppercase">04 / Projects</p>
+        <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-white">
+          Featured <span class="gradient-text">project</span>
+        </h2>
+      </div>
+
+      <!-- Project header -->
+      <div class="reveal mt-12 glass rounded-3xl p-8 sm:p-10">
+        <div class="flex flex-wrap items-start justify-between gap-6">
+          <div class="max-w-2xl">
+            <span class="text-xs px-3 py-1 rounded-full bg-accent/10 border border-accent/30 text-accent">
+              End-to-end Data Engineering Pipeline
+            </span>
+            <h3 class="mt-4 font-display text-2xl sm:text-3xl font-bold text-white">
+              RetailPulse: Retail Sales Data Engineering Pipeline
+            </h3>
+            <p class="mt-4 text-slate-400 leading-relaxed">
+              An end-to-end Bronze, Silver and Gold pipeline built in PySpark and Delta Lake on Databricks.
+              It loads 4 raw CSV files into 22 Unity Catalog tables, cleans the data, builds analytics
+              tables and publishes a Databricks dashboard.
+            </p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="chip">PySpark</span>
+              <span class="chip">Databricks</span>
+              <span class="chip">Delta Lake</span>
+              <span class="chip">Unity Catalog</span>
+              <span class="chip">Spark SQL</span>
+              <span class="chip">Window Functions</span>
+            </div>
+          </div>
+
+          <a href="https://github.com/Siddhi-sk" target="_blank" rel="noopener"
+             class="px-6 py-3 rounded-full border border-accent text-accent hover:bg-accent hover:text-navy-900 transition">
+            View on GitHub &rarr;
+          </a>
+        </div>
+
+        <!-- Animated numbers -->
+        <div class="mt-10 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+          <div class="stat-box">
+            <p class="stat-num"><span class="counter" data-target="22">0</span></p>
+            <p class="stat-label">Unity Catalog tables</p>
+          </div>
+          <div class="stat-box">
+            <p class="stat-num"><span class="counter" data-target="10000">0</span></p>
+            <p class="stat-label">Orders</p>
+          </div>
+          <div class="stat-box">
+            <p class="stat-num"><span class="counter" data-target="21968">0</span></p>
+            <p class="stat-label">Order items</p>
+          </div>
+          <div class="stat-box">
+            <p class="stat-num"><span class="counter" data-target="2000">0</span></p>
+            <p class="stat-label">Customers</p>
+          </div>
+          <div class="stat-box">
+            <p class="stat-num"><span class="counter" data-target="100">0</span></p>
+            <p class="stat-label">Products</p>
+          </div>
+          <div class="stat-box">
+            <p class="stat-num"><span class="counter" data-target="94.88" data-decimals="2">0</span>M</p>
+            <p class="stat-label">Net sales</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pipeline diagram -->
+      <div class="reveal mt-14">
+        <h3 class="font-display text-xl font-semibold text-white">Pipeline architecture</h3>
+        <p class="mt-2 text-sm text-slate-400">How raw CSV data becomes analysis-ready tables.</p>
+
+        <div class="mt-8 flex flex-col md:flex-row items-stretch gap-4">
+
+          <!-- Raw -->
+          <div class="stage glass flex-1">
+            <p class="stage-tag text-slate-400">Source</p>
+            <h4 class="stage-title">Raw CSV files</h4>
+            <p class="stage-text">4 files: orders, order items, customers, products</p>
+          </div>
+
+          <div class="flow-wrap"><span class="flow-arrow">&rarr;</span></div>
+
+          <!-- Bronze -->
+          <div class="stage glass flex-1 layer-bronze">
+            <p class="stage-tag">Bronze</p>
+            <h4 class="stage-title">Raw ingestion</h4>
+            <p class="stage-text">Raw data loaded into Delta tables</p>
+          </div>
+
+          <div class="flow-wrap"><span class="flow-arrow">&rarr;</span></div>
+
+          <!-- Silver -->
+          <div class="stage glass flex-1 layer-silver">
+            <p class="stage-tag">Silver</p>
+            <h4 class="stage-title">Cleaned data</h4>
+            <p class="stage-text">Types fixed, text trimmed, dates converted, duplicates removed</p>
+          </div>
+
+          <div class="flow-wrap"><span class="flow-arrow">&rarr;</span></div>
+
+          <!-- Gold -->
+          <div class="stage glass flex-1 layer-gold">
+            <p class="stage-tag">Gold</p>
+            <h4 class="stage-title">Analytics tables</h4>
+            <p class="stage-text">Sales, customers, products, daily sales, segments, net sales</p>
+          </div>
+
+          <div class="flow-wrap"><span class="flow-arrow">&rarr;</span></div>
+
+          <!-- Dashboard -->
+          <div class="stage glass flex-1">
+            <p class="stage-tag text-accent">Output</p>
+            <h4 class="stage-title">Dashboard</h4>
+            <p class="stage-text">9-widget Databricks dashboard</p>
+          </div>
+        </div>
+
+        <p class="mt-5 text-xs text-slate-500">
+          Orchestrated as a 4-task Databricks Job that can be re-run safely, with a reconciliation check at the end.
+        </p>
+      </div>
+
+      <!-- Feature cards -->
+      <div class="mt-14 grid md:grid-cols-2 gap-6">
+
+        <div class="reveal">
+          <div class="glass rounded-2xl p-6 h-full card-hover">
+            <div class="flex items-center gap-3">
+              <span class="icon-box">&#9998;</span>
+              <h4 class="font-display text-lg font-semibold text-white">Cleaning &amp; Standardization</h4>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-slate-400">
+              <li class="flex gap-3"><span class="text-accent">&#10148;</span>Fixed data types and converted dates</li>
+              <li class="flex gap-3"><span class="text-accent">&#10148;</span>Trimmed text values</li>
+              <li class="flex gap-3"><span class="text-accent">&#10148;</span>Removed duplicate records</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="reveal" style="transition-delay:.1s">
+          <div class="glass rounded-2xl p-6 h-full card-hover">
+            <div class="flex items-center gap-3">
+              <span class="icon-box">&#10003;</span>
+              <h4 class="font-display text-lg font-semibold text-white">Data Quality Handling</h4>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-slate-400">
+              <li class="flex gap-3"><span class="text-accent">&#10148;</span>Saved <span class="text-white font-medium">150 invalid order items</span> (quantity 0 or less) in a separate data quality table</li>
+              <li class="flex gap-3"><span class="text-accent">&#10148;</span>Used "Unknown Product" and "Unknown Customer" records so no sales were lost</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="glass rounded-2xl p-6 h-full card-hover">
+            <div class="flex items-center gap-3">
+              <span class="icon-box">&#9733;</span>
+              <h4 class="font-display text-lg font-semibold text-white">Gold Analytics</h4>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-slate-400">
+              <li class="flex gap-3"><span class="text-accent">&#10148;</span>Tables for sales, customer summary, product performance, daily sales and customer segments</li>
+              <li class="flex gap-3"><span class="text-accent">&#10148;</span>Net sales of <span class="text-white font-medium">94.88M</span> after removing cancelled and returned orders</li>
+              <li class="flex gap-3"><span class="text-accent">&#10148;</span>Joins, aggregations and window functions (lag, ntile, dense_rank)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="reveal" style="transition-delay:.1s">
+          <div class="glass rounded-2xl p-6 h-full card-hover">
+            <div class="flex items-center gap-3">
+              <span class="icon-box">&#8635;</span>
+              <h4 class="font-display text-lg font-semibold text-white">Automation &amp; Reliability</h4>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-slate-400">
+              <li class="flex gap-3"><span class="text-accent">&#10148;</span>Automated as a <span class="text-white font-medium">4-task Databricks Job</span></li>
+              <li class="flex gap-3"><span class="text-accent">&#10148;</span>Safe to re-run, using overwrite writes</li>
+              <li class="flex gap-3"><span class="text-accent">&#10148;</span>Reconciliation check fails the run if gold table totals do not match</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dashboard card -->
+      <div class="reveal mt-6">
+        <div class="glass rounded-2xl p-6 card-hover">
+          <div class="flex items-center gap-3">
+            <span class="icon-box">&#128202;</span>
+            <h4 class="font-display text-lg font-semibold text-white">Databricks Dashboard &middot; 9 widgets</h4>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="chip">Net Sales</span>
+            <span class="chip">Orders</span>
+            <span class="chip">Customers</span>
+            <span class="chip">Monthly Trend</span>
+            <span class="chip">Top Products</span>
+            <span class="chip">Category</span>
+            <span class="chip">State</span>
+            <span class="chip">Payment Method</span>
+            <span class="chip">Customer Segments</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= ACHIEVEMENTS ================= -->
+  <section id="achievements" class="relative py-24">
+    <div class="max-w-6xl mx-auto px-6">
+
+      <div class="reveal">
+        <p class="text-accent text-sm font-medium tracking-widest uppercase">05 / Achievements</p>
+        <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-white">
+          Recognition &amp; <span class="gradient-text">achievements</span>
+        </h2>
+      </div>
+
+      <div class="mt-12 grid md:grid-cols-2 gap-8">
+
+        <!-- MCA Rank -->
+        <div class="reveal">
+          <div class="glass rounded-3xl p-8 h-full card-hover flex gap-6 items-start">
+            <span class="award-icon">&#127942;</span>
+            <div>
+              <p class="text-xs uppercase tracking-widest text-slate-500">Academic</p>
+              <h3 class="mt-2 font-display text-2xl font-bold text-white">1st Rank in MCA</h3>
+              <p class="mt-3 text-slate-400 text-sm leading-relaxed">
+                Ranked first for academic excellence in the Master of Computer Applications
+                at Savitribai Phule Pune University, with a CGPA of 8.99.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Boxing -->
+        <div class="reveal" style="transition-delay:.15s">
+          <div class="glass rounded-3xl p-8 h-full card-hover flex gap-6 items-start">
+            <span class="award-icon">&#129354;</span>
+            <div>
+              <p class="text-xs uppercase tracking-widest text-slate-500">Sports</p>
+              <h3 class="mt-2 font-display text-2xl font-bold text-white">State-Level Boxing Player</h3>
+              <p class="mt-3 text-slate-400 text-sm leading-relaxed">
+                Represented at the state level in boxing in 2021.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="relative py-24 bg-navy-800/40 overflow-hidden">
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-accent/10 rounded-full blur-3xl"></div>
+
+    <div class="relative max-w-6xl mx-auto px-6">
+
+      <div class="reveal">
+        <p class="text-accent text-sm font-medium tracking-widest uppercase">06 / Contact</p>
+        <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-white">
+          Let's build something <span class="gradient-text">together</span>
+        </h2>
+        <p class="mt-3 text-slate-400 max-w-2xl">
+          I'm open to Data Engineer opportunities. Send me a message and I'll get back to you.
+        </p>
+      </div>
+
+      <div class="mt-12 grid lg:grid-cols-2 gap-12">
+
+        <!-- Left: contact cards -->
+        <div class="reveal space-y-4">
+
+          <a href="mailto:siddhi.kshirsagar2303@gmail.com" class="contact-card glass">
+            <span class="icon-box">&#9993;</span>
+            <div>
+              <p class="text-xs uppercase tracking-widest text-slate-500">Email</p>
+              <p class="text-white text-sm sm:text-base break-all">siddhi.kshirsagar2303@gmail.com</p>
+            </div>
+          </a>
+
+          <a href="tel:+917666203852" class="contact-card glass">
+            <span class="icon-box">&#9742;</span>
+            <div>
+              <p class="text-xs uppercase tracking-widest text-slate-500">Phone</p>
+              <p class="text-white">+91 7666203852</p>
+            </div>
+          </a>
+
+          <a href="https://linkedin.com/in/siddhi-kshirsagar-3b2588269" target="_blank" rel="noopener" class="contact-card glass">
+            <span class="icon-box">in</span>
+            <div>
+              <p class="text-xs uppercase tracking-widest text-slate-500">LinkedIn</p>
+              <p class="text-white text-sm sm:text-base break-all">linkedin.com/in/siddhi-kshirsagar-3b2588269</p>
+            </div>
+          </a>
+
+          <a href="https://github.com/Siddhi-sk" target="_blank" rel="noopener" class="contact-card glass">
+            <span class="icon-box">&lt;/&gt;</span>
+            <div>
+              <p class="text-xs uppercase tracking-widest text-slate-500">GitHub</p>
+              <p class="text-white">github.com/Siddhi-sk</p>
+            </div>
+          </a>
+
+          <a href="assets/Siddhi_Kshirsagar_Data_Engineer_Resume_AWS_and_Azure.pdf" download class="contact-card glass">
+            <span class="icon-box">&#8681;</span>
+            <div>
+              <p class="text-xs uppercase tracking-widest text-slate-500">Resume</p>
+              <p class="text-white">Download my resume (PDF)</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Right: form -->
+        <div class="reveal" style="transition-delay:.15s">
+          <form id="contact-form" class="glass rounded-3xl p-8 space-y-5">
+            <div>
+              <label for="name" class="form-label">Your name</label>
+              <input id="name" name="name" type="text" required placeholder="Your full name" class="input-field" />
+            </div>
+            <div>
+              <label for="email" class="form-label">Your email</label>
+              <input id="email" name="email" type="email" required placeholder="you@example.com" class="input-field" />
+            </div>
+            <div>
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="How can I help you?" class="input-field resize-none"></textarea>
+            </div>
+            <button type="submit"
+                    class="w-full px-6 py-3 rounded-full bg-accent text-navy-900 font-semibold hover:bg-accent-soft hover:-translate-y-1 transition shadow-lg shadow-accent/30">
+              Send Message
+            </button>
+            <p id="form-status" class="text-sm text-accent-soft min-h-[1.25rem]" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="border-t border-accent/10 bg-navy-950">
+    <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-6">
+
+      <div class="text-center md:text-left">
+        <a href="#home" class="font-display text-2xl font-bold text-white">SK<span class="text-accent">.</span></a>
+        <p class="mt-2 text-sm text-slate-500">Data Engineer &middot; PySpark &middot; Databricks &middot; AWS &middot; Azure</p>
+      </div>
+
+      <ul class="flex flex-wrap justify-center gap-6 text-sm">
+        <li><a href="#about" class="hover:text-accent transition">About</a></li>
+        <li><a href="#skills" class="hover:text-accent transition">Skills</a></li>
+        <li><a href="#experience" class="hover:text-accent transition">Experience</a></li>
+        <li><a href="#projects" class="hover:text-accent transition">Projects</a></li>
+        <li><a href="#contact" class="hover:text-accent transition">Contact</a></li>
+      </ul>
+
+      <div class="flex gap-3 text-sm">
+        <a href="https://github.com/Siddhi-sk" target="_blank" rel="noopener" class="px-4 py-2 rounded-full glass hover:text-accent transition">GitHub</a>
+        <a href="https://linkedin.com/in/siddhi-kshirsagar-3b2588269" target="_blank" rel="noopener" class="px-4 py-2 rounded-full glass hover:text-accent transition">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="border-t border-accent/10 py-5 text-center text-xs text-slate-500">
+      &copy; <span id="year">2026</span> Siddhi Kshirsagar. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="back-top" class="back-top" aria-label="Back to top">&uarr;</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
